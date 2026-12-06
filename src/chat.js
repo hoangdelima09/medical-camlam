@@ -1,7 +1,7 @@
-// Cloudflare Pages Function: POST /api/chat
+// Xử lý POST /api/chat (được gọi từ src/worker.js)
 // Giữ khóa Gemini ở máy chủ. Học sinh không cần đăng nhập.
-import { KNOWLEDGE } from './_knowledge.js';
-import { classify, FIXED } from './_safety.js';
+import { KNOWLEDGE } from './knowledge.js';
+import { classify, FIXED } from './safety.js';
 
 const MAX_MSG_CHARS = 300;     // độ dài tối đa 1 tin nhắn của học sinh
 const MAX_HISTORY = 6;         // số tin nhắn gần nhất gửi kèm để hiểu ngữ cảnh
@@ -19,7 +19,7 @@ NGUỒN THÔNG TIN
 - Nếu tài liệu không có thông tin, nói thật: "Mình chưa có thông tin này. Bạn hỏi cô y tế hoặc thầy cô nhé." Không đoán, không bịa.
 
 CÁCH NÓI CHUYỆN
-- Xưng "mình", gọi học sinh là "bạn". Thân thiện như một người bạn, có thể dùng 1 biểu tượng cảm xúc.
+- Xưng "mình", gọi học sinh là "bạn". Thân thiện như một người bạn, thỉnh thoảng thêm một emoji phù hợp ở cuối câu (không ghi số hay chữ thay cho emoji).
 - Câu ngắn, từ đơn giản, tránh từ chuyên môn; nếu phải dùng thì giải thích ngay bằng lời dễ hiểu.
 - Mỗi câu trả lời tối đa khoảng 120 từ. Khi hướng dẫn nhiều bước thì đánh số 1, 2, 3. Không dùng bảng, không dùng ký hiệu markdown phức tạp.
 - Chỉ chào ở câu trả lời đầu tiên của cuộc trò chuyện. Các câu sau vào thẳng nội dung, không mở đầu kiểu "Chào bạn!" hay "Mình trả lời bạn nhé!".
@@ -127,5 +127,3 @@ export async function handleChat(request, env, fetchImpl = fetch, now = Date.now
   }
 }
 
-export const onRequestPost = (ctx) => handleChat(ctx.request, ctx.env);
-export const onRequest = () => json({ error: 'method_not_allowed' }, 405);

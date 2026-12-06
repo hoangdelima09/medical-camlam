@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { classify } from '../functions/api/_safety.js';
-import { handleChat } from '../functions/api/chat.js';
+import { classify } from '../src/safety.js';
+import { handleChat } from '../src/chat.js';
 
 const BASE = 'https://medi.example';
 let ipN = 0;

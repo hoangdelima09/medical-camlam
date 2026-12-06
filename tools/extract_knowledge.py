@@ -3,7 +3,7 @@
 
 Dùng:  python3 -I tools/extract_knowledge.py "<đường dẫn .docx>"
 Tạo ra:
-  functions/api/_knowledge.js   - toàn văn tài liệu (nạp cho Gemini), bỏ mục NGUỒN THAM KHẢO
+  src/knowledge.js   - toàn văn tài liệu (nạp cho Gemini), bỏ mục NGUỒN THAM KHẢO
   public/faq.js                 - phần 'Câu hỏi thường gặp' (Hỏi/Đáp) cho nút bấm không cần AI
   public/knowledge-page.js      - các phần 1–6 để hiển thị trang 'Kiến thức nhanh'
 Chạy lại sau mỗi lần sửa tài liệu kiến thức.
@@ -77,9 +77,9 @@ def main():
             cur['lines'].append(l)
     sections = [s for s in sections if 'CÂU HỎI THƯỜNG GẶP' not in s['title'].upper()]
 
-    (ROOT / 'functions/api').mkdir(parents=True, exist_ok=True)
+    (ROOT / 'src').mkdir(parents=True, exist_ok=True)
     (ROOT / 'public').mkdir(parents=True, exist_ok=True)
-    (ROOT / 'functions/api/_knowledge.js').write_text(
+    (ROOT / 'src/knowledge.js').write_text(
         '// Tạo tự động bởi tools/extract_knowledge.py - không sửa tay.\n'
         'export const KNOWLEDGE = ' + json.dumps(full, ensure_ascii=False) + ';\n', encoding='utf-8')
     (ROOT / 'public/faq.js').write_text(

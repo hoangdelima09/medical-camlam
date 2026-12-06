@@ -1,11 +1,16 @@
-name = "medi-cam-lam"
-pages_build_output_dir = "./public"
+name = "medical-camlam"
+main = "src/worker.js"
 compatibility_date = "2025-01-01"
 
-# Tên model Gemini KHÔNG đặt sẵn vì tên model có thể đổi/hết hạn.
-# Nếu model này ngừng hoạt động, liệt kê model khả dụng của khóa rồi đổi dòng dưới.
+# Web tĩnh nằm trong public/. Riêng /api/* chạy Worker trước.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
 [vars]
 GEMINI_MODEL = "gemini-2.5-flash"   # đã thử OK ngày 06/12/2026; đổi nếu model hết hạn
-#
-# Khóa API KHÔNG ghi vào file này. Đặt bằng lệnh:
-#   npx wrangler pages secret put GEMINI_API_KEY --project-name medi-cam-lam
+
+# Khóa API KHÔNG ghi vào file này. Đặt trong Cloudflare:
+#   Worker → Settings → Variables and Secrets → Add → loại Secret, tên GEMINI_API_KEY
+# hoặc bằng lệnh:  npx wrangler secret put GEMINI_API_KEY
