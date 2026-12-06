@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/",
-    "extract": "python3 -I tools/extract_knowledge.py \"../Tai lieu kien thuc Tro ly Suc khoe THCS Cam Lam.docx\"",
+    "extract": "python3 -I tools/extract_knowledge.py \"../Tai lieu kien thuc Tro ly Suc khoe THCS Cam Lam.docx\" \"../_Thu_vien_kien_thuc_suc_khoe_hoc_duong_Medi.docx\"",
     "dev": "npx wrangler dev"
   }
 }

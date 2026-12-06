@@ -140,7 +140,7 @@
     ask(q);
   });
 
-  addMsg('Xin chào! Mình là Medi 💧 – trợ lý sức khỏe của trường. Bạn có thể hỏi mình về cách rửa tay và cách phòng bệnh cúm mùa, tiêu chảy, tay chân miệng, đau mắt đỏ nhé.', 'bot');
+  addMsg('Xin chào! Mình là Medi 💧 – trợ lý sức khỏe của trường. Bạn có thể hỏi mình về cách rửa tay và cách phòng bệnh cúm mùa, tiêu chảy, tay chân miệng, đau mắt đỏ, COVID-19 nhé.', 'bot');
   renderChips();
 
   // ---------- trò chơi ----------

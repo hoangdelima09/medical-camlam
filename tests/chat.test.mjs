@@ -109,3 +109,25 @@ test('giới hạn tần suất theo IP', async () => {
   const other = await handleChat(req(msgs('rửa tay'), { ip: '8.8.8.8' }), ENV, f, 1_000_000);
   assert.equal(other.status, 200);
 });
+
+test('COVID-19: có trong tài liệu nạp cho AI và câu hỏi đi tới AI', async () => {
+  const calls = [];
+  for (const q of ['COVID-19 lây như thế nào?', 'covid co nguy hiem khong', 'Triệu chứng của COVID-19 là gì?']) {
+    assert.equal(classify(q), null, q);
+  }
+  await handleChat(req(msgs('COVID-19 lây như thế nào?')), ENV, fakeGemini('ok', calls));
+  const sys = JSON.parse(calls[0].init.body).systemInstruction.parts[0].text;
+  assert.match(sys, /SARS-CoV-2/);
+  assert.match(sys, /Bệnh COVID-19/);
+  assert.match(sys, /phòng 5 bệnh/);
+  assert.match(sys, /hạt khí dung/);
+});
+
+test('COVID-19: dấu hiệu nặng và hỏi thuốc vẫn bị lọc, không gửi AI', async () => {
+  const calls = [];
+  const a = await (await handleChat(req(msgs('em bị covid, khó thở')), ENV, fakeGemini('x', calls))).json();
+  assert.equal(a.kind, 'emergency');
+  const b = await (await handleChat(req(msgs('covid uống thuốc gì')), ENV, fakeGemini('x', calls))).json();
+  assert.equal(b.kind, 'medicine');
+  assert.equal(calls.length, 0);
+});

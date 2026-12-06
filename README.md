@@ -53,4 +53,4 @@ Sửa file .docx rồi chạy `npm run extract`, sau đó push lên GitHub (Clou
 ## Giới hạn cần biết
 - Hình ở trò "Đuổi hình bắt bước" là biểu tượng cảm xúc, không phải ảnh thao tác chuẩn.
 - Trợ lý chỉ có tiếng Việt, chưa có tiếng Raglai.
-- Trợ lý chỉ nói về rửa tay và 4 bệnh trong tài liệu; chưa có thi đua theo chi đội (SKKN dùng Quizizz cho phần này).
+- Trợ lý chỉ nói về rửa tay và 5 bệnh trong tài liệu (cúm mùa, tiêu chảy, tay chân miệng, đau mắt đỏ, COVID-19); chưa có thi đua theo chi đội (SKKN dùng Quizizz cho phần này).

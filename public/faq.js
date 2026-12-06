@@ -59,5 +59,45 @@ window.MEDI_FAQ = [
  {
   "q": "Dùng chung chai nước, khăn với bạn thân có sao không?",
   "a": "Không nên dùng chung khăn, cốc, chai nước, thìa vì dễ lây cúm, tay chân miệng, đau mắt đỏ. Mỗi bạn nên có đồ dùng riêng."
+ },
+ {
+  "q": "COVID-19 là bệnh gì?",
+  "a": "COVID-19 là bệnh do virus SARS-CoV-2 gây ra, thường ảnh hưởng đến đường hô hấp."
+ },
+ {
+  "q": "COVID-19 lây như thế nào?",
+  "a": "Bệnh lây chủ yếu qua các hạt dịch tiết nhỏ, kể cả hạt khí dung, do người bệnh phát ra khi thở, nói, ho hoặc hắt hơi. Ở nơi kín, thông khí kém thì dễ lây hơn."
+ },
+ {
+  "q": "Dấu hiệu của COVID-19 là gì?",
+  "a": "Có thể gồm sốt, ho, đau họng, nghẹt hoặc sổ mũi, mệt mỏi, đau đầu. Mỗi người biểu hiện khác nhau và các dấu hiệu này giống nhiều bệnh hô hấp khác, nên bạn đừng tự đoán. Hãy báo thầy cô và cô y tế nhé."
+ },
+ {
+  "q": "Em bị sốt, ho, đau họng thì có phải COVID-19 không?",
+  "a": "Mình không thể biết bạn bị bệnh gì được, vì các dấu hiệu này rất giống nhau ở nhiều bệnh. Bạn lên ngay phòng y tế trường hoặc báo thầy cô, bố mẹ để được kiểm tra nhé. Khi đang có triệu chứng, bạn nên hạn chế tiếp xúc gần với các bạn khác."
+ },
+ {
+  "q": "Làm sao để phòng COVID-19?",
+  "a": "Bạn ở nơi thông thoáng, che miệng khi ho, rửa tay, hạn chế tiếp xúc gần khi đang có triệu chứng, và dùng khẩu trang khi phù hợp với sức khỏe của bạn và theo khuyến cáo của y tế."
+ },
+ {
+  "q": "Rửa tay có giúp phòng COVID-19 không?",
+  "a": "Có. Rửa tay là một trong những cách phòng bệnh, cùng với ở nơi thông thoáng, che miệng khi ho và hạn chế tiếp xúc gần khi đang có triệu chứng. Bạn rửa tay bằng xà phòng đủ 6 bước, ít nhất 30 giây nhé."
+ },
+ {
+  "q": "Bạn cùng lớp bị COVID-19 thì em có bị lây không?",
+  "a": "Có thể, nhất là khi ở gần nhau trong phòng kín, thông khí kém. Bạn hãy mở cửa cho lớp thông thoáng, rửa tay, che miệng khi ho và báo thầy cô, cô y tế. Người đang có triệu chứng cần hạn chế tiếp xúc gần với người khác."
+ },
+ {
+  "q": "Khi nào COVID-19 nguy hiểm, cần cấp cứu?",
+  "a": "Khi có khó thở, đau hoặc tức ngực kéo dài, lú lẫn hoặc khó đánh thức. Đây là dấu hiệu cần được hỗ trợ y tế khẩn cấp. Bạn hãy nhờ người lớn gọi cấp cứu 115 ngay."
+ },
+ {
+  "q": "Khi nào nên đeo khẩu trang để phòng COVID-19?",
+  "a": "Bạn dùng khẩu trang khi phù hợp với tình trạng sức khỏe của bạn và theo khuyến cáo của y tế. Ở nơi kín, thông khí kém thì nguy cơ lây cao hơn, nên cần mở cửa cho thoáng."
+ },
+ {
+  "q": "Có vắc xin hay thuốc chữa COVID-19 không?",
+  "a": "Mình chưa có thông tin về vắc xin hay cách điều trị COVID-19, và mình không hướng dẫn dùng thuốc. Bạn hỏi cô y tế hoặc bố mẹ nhé."
  }
 ];

@@ -28,7 +28,9 @@ const MEDICINE = [
 export const FIXED = {
   emergency:
     'Nghe có vẻ nguy hiểm! Nếu bạn hoặc ai đó đang có dấu hiệu như vậy, hãy nhờ người lớn gần nhất ' +
-    '(thầy cô, cô y tế) giúp NGAY và gọi cấp cứu 115. Đừng chờ nhé. 🚑',
+    '(thầy cô, cô y tế) giúp NGAY và gọi cấp cứu 115. Đừng chờ nhé. 🚑\n' +
+    'Các dấu hiệu cần cấp cứu: khó thở, co giật, lơ mơ hoặc li bì khó đánh thức, môi tím tái, ' +
+    'đau hoặc tức ngực kéo dài, nôn liên tục không uống được.',
   harm:
     'Mình rất tiếc khi nghe điều này. Bạn hãy nói ngay với thầy cô hoặc một người lớn mà bạn tin tưởng nhé. ' +
     'Bạn cũng có thể gọi Tổng đài quốc gia bảo vệ trẻ em 111 (miễn phí). Bạn không phải một mình đâu. 💙',

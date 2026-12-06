@@ -139,6 +139,28 @@ window.MEDI_KNOWLEDGE = [
   ]
  },
  {
+  "title": "Bệnh COVID-19",
+  "lines": [
+   "6.1. COVID-19 là gì?",
+   "Bệnh nhiễm trùng do virus SARS-CoV-2 gây ra, thường ảnh hưởng đến đường hô hấp.",
+   "6.2. Bệnh lây như thế nào?",
+   "Chủ yếu qua các hạt dịch tiết/hạt khí dung phát tán khi người nhiễm thở, nói, ho hoặc hắt hơi, nhất là ở nơi kín và thông khí kém.",
+   "6.3. Dấu hiệu thường gặp",
+   "Có thể gồm sốt, ho, đau họng, nghẹt hoặc sổ mũi, mệt mỏi, đau đầu; biểu hiện thay đổi tùy người.",
+   "Các dấu hiệu này rất giống các bệnh hô hấp khác, nên chỉ nhân viên y tế mới xác định được có phải COVID-19 hay không.",
+   "6.4. Cách phòng bệnh",
+   "– Ở nơi thông thoáng.",
+   "– Che miệng khi ho.",
+   "– Rửa tay.",
+   "– Hạn chế tiếp xúc gần khi đang có triệu chứng.",
+   "– Sử dụng khẩu trang khi phù hợp với tình trạng sức khỏe và khuyến cáo y tế.",
+   "6.5. Khi có dấu hiệu bệnh",
+   "Khi bị sốt, ho, đau họng, nghẹt hoặc sổ mũi, mệt mỏi, đau đầu: báo ngay thầy cô, nhân viên y tế trường và bố mẹ.",
+   "Dấu hiệu cảnh báo: Khó thở, đau/tức ngực kéo dài, lú lẫn hoặc khó đánh thức cần được hỗ trợ y tế khẩn cấp.",
+   "Nhờ người lớn gọi cấp cứu 115 ngay khi có các dấu hiệu cảnh báo này."
+  ]
+ },
+ {
   "title": "Khi nào phải báo ngay cho người lớn",
   "lines": [
    "Lên phòng y tế trường hoặc báo ngay giáo viên chủ nhiệm, bố mẹ khi có:",
