@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087d82">
+<meta name="description" content="Trợ lý ảo Sức khỏe THCS Cam Lâm: hỏi đáp về rửa tay và phòng bệnh truyền nhiễm học đường.">
+<title>Trợ lý ảo Sức khỏe THCS Cam Lâm</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="assets/medi.svg" alt="" width="52" height="52">
+  <div class="top-text">
+    <h1>Trợ lý ảo Sức khỏe THCS Cam Lâm</h1>
+    <p>Mình là Medi – Phân hiệu Trần Đại Nghĩa</p>
+  </div>
+  <button id="fontBtn" class="icon-btn" type="button" aria-label="Phóng to chữ" title="Phóng to chữ">A+</button>
+</header>
+
+<p class="notice" role="note">Medi là trợ lý ảo, <strong>không thay thế cô y tế</strong> và không chẩn đoán bệnh.
+Đừng nhập tên, lớp, số điện thoại. Thấy không khỏe, hãy lên phòng y tế hoặc báo thầy cô.</p>
+
+<main id="main">
+  <section id="tab-chat" class="tab" aria-label="Hỏi Medi">
+    <div id="log" class="log" role="log" aria-live="polite"></div>
+    <div id="chips" class="chips"></div>
+    <form id="form" class="composer" autocomplete="off">
+      <label class="sr" for="input">Câu hỏi của bạn</label>
+      <input id="input" type="text" maxlength="300" placeholder="Bạn muốn hỏi gì về rửa tay, phòng bệnh?" enterkeyhint="send">
+      <button id="send" type="submit">Gửi</button>
+    </form>
+  </section>
+
+  <section id="tab-play" class="tab" hidden aria-label="Chơi mà học"></section>
+  <section id="tab-know" class="tab" hidden aria-label="Kiến thức nhanh"></section>
+</main>
+
+<nav class="tabs" aria-label="Chức năng">
+  <button type="button" data-tab="chat" class="on" aria-current="page">💬<span>Hỏi Medi</span></button>
+  <button type="button" data-tab="play">🎮<span>Chơi mà học</span></button>
+  <button type="button" data-tab="know">📖<span>Kiến thức</span></button>
+</nav>
+
+<script src="faq.js"></script>
+<script src="knowledge-page.js"></script>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

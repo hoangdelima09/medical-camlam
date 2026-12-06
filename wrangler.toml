@@ -1,0 +1,11 @@
+name = "medi-cam-lam"
+pages_build_output_dir = "./public"
+compatibility_date = "2025-01-01"
+
+# Tên model Gemini KHÔNG đặt sẵn vì tên model có thể đổi/hết hạn.
+# Nếu model này ngừng hoạt động, liệt kê model khả dụng của khóa rồi đổi dòng dưới.
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"   # đã thử OK ngày 06/12/2026; đổi nếu model hết hạn
+#
+# Khóa API KHÔNG ghi vào file này. Đặt bằng lệnh:
+#   npx wrangler pages secret put GEMINI_API_KEY --project-name medi-cam-lam
